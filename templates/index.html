@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Resume & Cover Letter Writer</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Resume & Cover Letter Generator</h1>
+
+        <form id="resume-form">
+            <input type="text" name="name" placeholder="Full Name" required>
+            <textarea name="education" placeholder="Education" required></textarea>
+            <textarea name="experience" placeholder="Work Experience" required></textarea>
+            <input type="text" name="job_role" placeholder="Target Job Role" required>
+            <button type="submit">Generate</button>
+        </form>
+
+        <div class="output">
+            <h2>Resume</h2>
+            <pre id="resume"></pre>
+
+            <h2>Cover Letter</h2>
+            <pre id="cover_letter"></pre>
+        </div>
+    </div>
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
